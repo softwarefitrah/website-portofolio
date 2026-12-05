@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fitra — Creative Technologist &amp; Portfolio</title>
+
+  <!-- ============ SEO ============ -->
+  <meta name="description" content="Portofolio multidisiplin Fitra: pengembangan web, desain visual, konten media, dan karya akademik." />
+  <meta name="author" content="Fitra" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fitra — Creative Technologist &amp; Portfolio" />
+  <meta property="og:description" content="Portofolio multidisiplin: code, design, media, dan karya akademik." />
+  <meta name="theme-color" content="#0E7C66" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- ============ FONT ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Kembali ke atas">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span class="brand-name">Fitra</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#works">Karya</a>
+        <a href="#credentials">Pencapaian</a>
+        <a class="nav-cta" href="#contact">Hubungi Saya</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Tersedia untuk kolaborasi &amp; proyek baru</p>
+          <h1>
+            Hai, saya <span class="accent">Fitra</span>.<br />
+            Saya <span class="rotator" id="rotator" aria-live="polite">membangun antarmuka web</span>.
+          </h1>
+          <p class="lede">
+            Mahasiswa dan <em>creative technologist</em> yang menggabungkan kode, desain, dan
+            bercerita lewat media. Saya suka mengubah ide sederhana menjadi karya yang nyata,
+            rapi, dan menyenangkan digunakan.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">Lihat Karya</a>
+            <a class="btn btn-ghost" href="#contact">Hubungi Saya</a>
+          </div>
+          <ul class="hero-stats" aria-label="Ringkasan singkat">
+            <li><strong>6+</strong><span>Proyek</span></li>
+            <li><strong>4</strong><span>Bidang</span></li>
+            <li><strong>3</strong><span>Tahun belajar</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-card">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="monogram">F</div>
+            <div class="visual-tags">
+              <span>Code</span><span>Design</span><span>Media</span>
+            </div>
+          </div>
+          <div class="floating-chip chip-a">HTML &amp; CSS</div>
+          <div class="floating-chip chip-b">Figma</div>
+          <div class="floating-chip chip-c">Video</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo reveal" aria-hidden="true">
+          <!-- Ganti dengan foto Anda: ganti div ini menjadi <img src="assets/img/foto.jpg" alt="Foto Fitra" /> -->
+          <div class="photo-placeholder">
+            <span class="photo-initials">F</span>
+            <span class="photo-hint">Ganti dengan foto Anda</span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="section-kicker">Tentang Saya</p>
+          <h2>Belajar sambil membangun, membangun sambil belajar.</h2>
+          <p>
+            Saya percaya portofolio terbaik bukan sekadar daftar karya, tetapi cerita tentang
+            bagaimana sebuah masalah dipecahkan. Saat ini saya mendalami pengembangan web,
+            desain antarmuka, produksi konten, dan riset akademik — dan menikmati titik temu
+            di antara semuanya.
+          </p>
+          <p>
+            Di luar layar, saya suka bereksperimen dengan hal baru, mendokumentasikan proses,
+            dan berbagi apa yang saya pelajari.
+          </p>
+
+          <ul class="facts">
+            <li><span aria-hidden="true">🎓</span> Mahasiswa aktif</li>
+            <li><span aria-hidden="true">📍</span> Indonesia</li>
+            <li><span aria-hidden="true">🌱</span> Terbuka untuk magang</li>
+          </ul>
+
+          <a class="btn btn-ghost" href="assets/cv.pdf" download>Unduh CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Keahlian &amp; Tools</p>
+          <h2>Empat bidang, satu cara berpikir.</h2>
+          <p class="section-sub">Kombinasi skill teknis dan kreatif yang saya gunakan sehari-hari.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Membangun halaman yang cepat, responsif, dan mudah dirawat.</p>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+            </div>
+            <h3>UI &amp; Graphic Design</h3>
+            <p>Merancang tampilan yang bersih, konsisten, dan enak dilihat.</p>
+            <ul class="tags">
+              <li>Figma</li><li>Canva</li><li>Tipografi</li><li>Layout</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            </div>
+            <h3>Content &amp; Media</h3>
+            <p>Mengemas cerita menjadi konten visual yang menarik.</p>
+            <ul class="tags">
+              <li>Editing Video</li><li>Fotografi</li><li>Copywriting</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <h3>Riset &amp; Akademik</h3>
+            <p>Meneliti, menulis, dan menyusun karya secara terstruktur.</p>
+            <ul class="tags">
+              <li>Penulisan</li><li>Analisis</li><li>Presentasi</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WORKS ================= -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Karya Pilihan</p>
+          <h2>Proyek yang saya kerjakan.</h2>
+          <p class="section-sub">Filter berdasarkan bidang untuk melihat karya yang relevan.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter karya">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua</button>
+          <button class="filter-btn" data-filter="code" aria-pressed="false">Code</button>
+          <button class="filter-btn" data-filter="design" aria-pressed="false">Design</button>
+          <button class="filter-btn" data-filter="media" aria-pressed="false">Media</button>
+          <button class="filter-btn" data-filter="academic" aria-pressed="false">Akademik</button>
+        </div>
+
+        <div class="works-grid" id="worksGrid">
+          <!-- ===== GANTI: duplikat kartu di bawah untuk menambah karya ===== -->
+          <article class="work-card reveal" data-cat="code">
+            <div class="work-thumb thumb-code" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span class="work-cat">Code</span>
+            </div>
+            <div class="work-body">
+              <h3>Website Profil Sekolah</h3>
+              <p>Redesign situs profil dengan fokus pada kecepatan dan kemudahan navigasi.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>Responsif</li></ul>
+              <div class="work-links">
+                <a href="#" aria-label="Lihat demo Website Profil Sekolah">Demo →</a>
+                <a href="#" aria-label="Lihat kode Website Profil Sekolah">Kode</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="design">
+            <div class="work-thumb thumb-design" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+              <span class="work-cat">Design</span>
+            </div>
+            <div class="work-body">
+              <h3>Aplikasi Mobile Banking</h3>
+              <p>Konsep antarmuka aplikasi dengan alur sederhana dan visual yang bersih.</p>
+              <ul class="tags"><li>Figma</li><li>UI Design</li><li>Prototype</li></ul>
+              <div class="work-links">
+                <a href="#" aria-label="Lihat detail Aplikasi Mobile Banking">Detail →</a>
+                <a href="#" aria-label="Lihat prototipe Aplikasi Mobile Banking">Prototipe</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="media">
+            <div class="work-thumb thumb-media" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              <span class="work-cat">Media</span>
+            </div>
+            <div class="work-body">
+              <h3>Video Profil Organisasi</h3>
+              <p>Produksi video pendek untuk memperkenalkan kegiatan dan nilai organisasi.</p>
+              <ul class="tags"><li>Editing</li><li>Storyboard</li><li>Motion</li></ul>
+              <div class="work-links">
+                <a href="#" aria-label="Tonton Video Profil Organisasi">Tonton →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="academic">
+            <div class="work-thumb thumb-academic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <span class="work-cat">Akademik</span>
+            </div>
+            <div class="work-body">
+              <h3>Makalah Sistem Informasi</h3>
+              <p>Kajian penerapan teknologi informasi pada proses bisnis UMKM lokal.</p>
+              <ul class="tags"><li>Riset</li><li>Penulisan</li><li>Presentasi</li></ul>
+              <div class="work-links">
+                <a href="#" aria-label="Baca Makalah Sistem Informasi">Baca →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="code">
+            <div class="work-thumb thumb-code" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span class="work-cat">Code</span>
+            </div>
+            <div class="work-body">
+              <h3>Aplikasi To-Do Sederhana</h3>
+              <p>Latihan JavaScript dengan penyimpanan lokal dan antarmuka minimalis.</p>
+              <ul class="tags"><li>JavaScript</li><li>LocalStorage</li></ul>
+              <div class="work-links">
+                <a href="#" aria-label="Lihat demo Aplikasi To-Do">Demo →</a>
+                <a href="#" aria-label="Lihat kode Aplikasi To-Do">Kode</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="design">
+            <div class="work-thumb thumb-design" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+              <span class="work-cat">Design</span>
+            </div>
+            <div class="work-body">
+              <h3>Identitas Visual Acara Kampus</h3>
+              <p>Desain logo, poster, dan media sosial untuk sebuah acara mahasiswa.</p>
+              <ul class="tags"><li>Branding</li><li>Poster</li><li>Canva</li></ul>
+              <div class="work-links">
+                <a href="#" aria-label="Lihat detail Identitas Visual Acara Kampus">Detail →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="works-empty" id="worksEmpty" hidden>Belum ada karya di kategori ini.</p>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED ================= -->
+    <section class="section section-alt" id="featured">
+      <div class="container featured-grid">
+        <div class="featured-visual reveal" aria-hidden="true">
+          <div class="browser-mock">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="browser-body">
+              <div class="mock-line w-60"></div>
+              <div class="mock-line w-90"></div>
+              <div class="mock-line w-75"></div>
+              <div class="mock-row">
+                <div class="mock-box"></div><div class="mock-box"></div><div class="mock-box"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-copy reveal">
+          <p class="section-kicker">Karya Unggulan</p>
+          <h2>Website Profil Sekolah</h2>
+          <p>
+            Proyek yang paling saya banggakan sejauh ini. Berawal dari keluhan pengguna
+            yang sulit menemukan informasi, saya merancang ulang struktur halaman,
+            menyederhanakan navigasi, dan mengoptimalkan performa.
+          </p>
+          <ol class="process">
+            <li><strong>Masalah</strong><span>Informasi tersebar dan sulit diakses.</span></li>
+            <li><strong>Proses</strong><span>Riset pengguna, wireframe, lalu implementasi.</span></li>
+            <li><strong>Hasil</strong><span>Navigasi lebih jelas dan waktu muat lebih cepat.</span></li>
+          </ol>
+          <a class="btn btn-primary" href="#works">Lihat proyek lain</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CREDENTIALS ================= -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Pencapaian</p>
+          <h2>Pengalaman &amp; kredensial.</h2>
+        </div>
+
+        <div class="cred-grid">
+          <ul class="timeline reveal">
+            <li>
+              <span class="timeline-year">2026</span>
+              <div>
+                <h3>Magang / Proyek Freelance</h3>
+                <p>Mengerjakan website dan desain untuk kebutuhan organisasi dan UMKM.</p>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-year">2025</span>
+              <div>
+                <h3>Sertifikasi Dasar Web Development</h3>
+                <p>Menyelesaikan pelatihan HTML, CSS, dan JavaScript bersertifikat.</p>
+              </div>
+            </li>
+            <li>
+              <span class="timeline-year">2024</span>
+              <div>
+                <h3>Anggota Divisi Media &amp; Kreatif</h3>
+                <p>Mengelola konten visual dan dokumentasi kegiatan kampus.</p>
+              </div>
+            </li>
+          </ul>
+
+          <figure class="testimonial reveal">
+            <blockquote>
+              “Fitra cepat belajar dan teliti dalam mengerjakan detail. Hasil desainnya
+              rapi dan mudah diterapkan.”
+            </blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">A</span>
+              <span><strong>Nama Dosen / Pembimbing</strong><br />Jabatan, Institusi</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section-dark" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="section-kicker">Kontak</p>
+          <h2>Mari bekerja sama.</h2>
+          <p>
+            Punya proyek, tawaran magang, atau sekadar ingin berdiskusi?
+            Kirim pesan lewat form di samping atau hubungi saya langsung.
+          </p>
+
+          <ul class="contact-links">
+            <!-- GANTI email, nomor, dan link di bawah ini -->
+            <li><span aria-hidden="true">✉️</span><a href="mailto:email@contoh.com">email@contoh.com</a></li>
+            <li><span aria-hidden="true">💼</span><a href="https://linkedin.com/in/username" target="_blank" rel="noopener">linkedin.com/in/username</a></li>
+            <li><span aria-hidden="true">🐙</span><a href="https://github.com/softwarefitrah" target="_blank" rel="noopener">github.com/softwarefitrah</a></li>
+            <li><span aria-hidden="true">📸</span><a href="https://instagram.com/username" target="_blank" rel="noopener">@username</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" placeholder="Nama Anda" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="4" placeholder="Ceritakan proyek atau pertanyaan Anda..." required></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Kirim Pesan</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Fitra. Dibuat dengan HTML, CSS &amp; JavaScript.</p>
+      <a href="#top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
