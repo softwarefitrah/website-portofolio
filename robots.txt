@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Jangan indeks folder internal bila ada
+Disallow: /.well-known/

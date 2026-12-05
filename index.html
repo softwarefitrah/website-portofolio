@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fitra — Creative Technologist &amp; Portfolio</title>
 
+  <!-- ============ KEAMANAN ============ -->
+  <!-- Batasi sumber daya yang boleh dimuat (CSP). Catatan: 'unsafe-inline'
+       pada style diperlukan karena JS mengatur animasi kartu karya. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
   <!-- ============ SEO ============ -->
   <meta name="description" content="Portofolio multidisiplin Fitra: pengembangan web, desain visual, konten media, dan karya akademik." />
   <meta name="author" content="Fitra" />
@@ -394,9 +400,9 @@
           <ul class="contact-links">
             <!-- GANTI email, nomor, dan link di bawah ini -->
             <li><span aria-hidden="true">✉️</span><a href="mailto:email@contoh.com">email@contoh.com</a></li>
-            <li><span aria-hidden="true">💼</span><a href="https://linkedin.com/in/username" target="_blank" rel="noopener">linkedin.com/in/username</a></li>
-            <li><span aria-hidden="true">🐙</span><a href="https://github.com/softwarefitrah" target="_blank" rel="noopener">github.com/softwarefitrah</a></li>
-            <li><span aria-hidden="true">📸</span><a href="https://instagram.com/username" target="_blank" rel="noopener">@username</a></li>
+            <li><span aria-hidden="true">💼</span><a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer">linkedin.com/in/username</a></li>
+            <li><span aria-hidden="true">🐙</span><a href="https://github.com/softwarefitrah" target="_blank" rel="noopener noreferrer">github.com/softwarefitrah</a></li>
+            <li><span aria-hidden="true">📸</span><a href="https://instagram.com/username" target="_blank" rel="noopener noreferrer">@username</a></li>
           </ul>
         </div>
 

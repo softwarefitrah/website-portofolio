@@ -90,3 +90,14 @@ Website di GitHub Pages otomatis diperbarui dalam ~1 menit.
 - [ ] Buat file `cv.pdf`
 - [ ] Cek tampilan di HP (lebar 375px)
 - [ ] Kompres gambar ke format WebP (max ~200 KB)
+
+## Keamanan
+
+- **2FA GitHub wajib aktif** di https://github.com/settings/security — ini perlindungan terpenting.
+- Website ini statis (tanpa server/database), sehingga celah seperti SQL injection atau remote code execution tidak berlaku.
+- `Content-Security-Policy` dan `Referrer-Policy` dipasang lewat `<meta>` karena GitHub Pages tidak mendukung header HTTP custom.
+- File `/.well-known/security.txt` berisi kontak untuk melaporkan celah keamanan.
+- Saat mengisi email asli di bagian kontak, pertimbangkan memakai **Formspree** agar alamat email tidak mudah dipanen bot spam.
+- Jangan pernah menyimpan token/API key/password di dalam folder ini (semua file terlihat publik).
+- Folder proyek sebaiknya disimpan di luar OneDrive agar sinkronisasi tidak merusak folder `.git`.
+
