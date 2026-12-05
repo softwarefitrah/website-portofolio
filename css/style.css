@@ -578,20 +578,25 @@ p { color: var(--muted); }
 }
 .work-links a:hover { border-color: var(--accent); }
 
-.works-empty {
+.works-empty,
+.cred-empty {
   text-align: center;
   padding: 56px 24px;
   border: 1px dashed var(--line);
   border-radius: var(--radius);
   background: var(--surface);
 }
-.works-empty-title {
+.works-empty-title,
+.cred-empty-title {
   font-family: var(--font-head);
   font-weight: 700;
   font-size: 1.12rem;
   color: var(--ink);
   margin-bottom: 6px;
 }
+
+/* Saat pencapaian masih kosong, buat satu kolom penuh */
+.cred-grid:has(> .cred-empty) { grid-template-columns: 1fr; }
 
 /* =========================================================
    FEATURED

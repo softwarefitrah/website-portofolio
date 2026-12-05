@@ -57,6 +57,18 @@ menyesuaikan (diatur oleh `js/main.js`).
 
 > Butuh section "Karya Unggulan"? Template aslinya ada di riwayat Git, commit `c22e376`.
 
+### Menambah pencapaian
+
+Bagian **Pencapaian** juga sengaja dikosongkan. Di `#credentials` (`index.html`)
+tersedia template `<ul class="timeline">` dan `<figure class="testimonial">` yang
+dibungkus komentar HTML.
+
+1. Hapus `<!--` dan `-->` di sekitar template.
+2. Duplikat `<li>` untuk setiap pengalaman/sertifikat/prestasi.
+3. Testimoni opsional — hapus bagian `figure` jika tidak digunakan.
+
+Saat bagian pencapaian masih kosong, tampilannya otomatis satu kolom penuh.
+
 ### Mengganti warna
 
 Buka `css/style.css`, ubah variabel di bagian `:root`:
