@@ -179,7 +179,35 @@
     });
   }
 
-  /* ---------- 8. Tahun otomatis di footer ---------- */
+  /* ---------- 8. Tombol & tautan kembali ke atas ---------- */
+  const toTop = document.getElementById("toTop");
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  function scrollToTop() {
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReduced.matches ? "auto" : "smooth",
+    });
+  }
+
+  if (toTop) {
+    const updateToTop = () => {
+      toTop.hidden = window.scrollY < 420;
+    };
+    window.addEventListener("scroll", updateToTop, { passive: true });
+    updateToTop();
+    toTop.addEventListener("click", scrollToTop);
+  }
+
+  // Brand dan tautan footer "Kembali ke atas" memakai scroll halus yang pasti bekerja.
+  document.querySelectorAll('a[href="#top"]').forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      scrollToTop();
+    });
+  });
+
+  /* ---------- 9. Tahun otomatis di footer ---------- */
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 })();

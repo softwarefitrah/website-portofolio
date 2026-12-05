@@ -154,6 +154,30 @@ p { color: var(--muted); }
   border-radius: 6px;
 }
 
+/* Beri jarak agar judul section tidak tertutup header sticky saat diklik */
+section[id] { scroll-margin-top: 86px; }
+
+/* ---------- Tombol kembali ke atas ---------- */
+.to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 12px 26px -10px rgba(14, 124, 102, 0.75);
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+.to-top:hover { background: var(--accent-dark); transform: translateY(-3px); }
+.to-top:active { transform: translateY(-1px); }
+
 /* =========================================================
    HEADER
    ========================================================= */
@@ -869,6 +893,11 @@ p { color: var(--muted); }
   .hero-actions .btn { flex: 1; }
   .footer-inner { flex-direction: column; text-align: center; }
   .process li { grid-template-columns: 1fr; gap: 4px; }
+  .to-top { right: 16px; bottom: 16px; width: 44px; height: 44px; }
+}
+
+@media print {
+  .to-top { display: none; }
 }
 
 /* ---------- Reduced motion ---------- */
