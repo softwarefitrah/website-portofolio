@@ -41,9 +41,21 @@ Cari komentar `<!-- GANTI ... -->` di `index.html`, lalu ubah:
 
 ### Menambah karya baru
 
-Salin satu blok `<article class="work-card reveal" data-cat="code"> ... </article>`
-di dalam `#worksGrid`, lalu ubah isinya. Nilai `data-cat` yang tersedia:
-`code`, `design`, `media`, `academic`.
+Bagian karya **sengaja dikosongkan** — tidak ada karya contoh/palsu.
+
+Di dalam `#worksGrid` (file `index.html`) sudah tersedia **template kartu** yang dibungkus
+komentar HTML. Cara memakainya:
+
+1. Hapus tanda `<!--` dan `-->` di sekitar template tersebut.
+2. Duplikat blok `<article class="work-card reveal" data-cat="code"> ... </article>`
+   untuk setiap karya baru.
+3. Ubah judul, deskripsi, tag, dan link.
+4. Nilai `data-cat` yang tersedia: `code`, `design`, `media`, `academic`.
+
+Saat karya pertama ditambahkan, filter dan pesan "Karya sedang disiapkan" otomatis
+menyesuaikan (diatur oleh `js/main.js`).
+
+> Butuh section "Karya Unggulan"? Template aslinya ada di riwayat Git, commit `c22e376`.
 
 ### Mengganti warna
 

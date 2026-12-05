@@ -46,6 +46,8 @@ body {
 
 img, svg { display: block; max-width: 100%; }
 
+[hidden] { display: none !important; }
+
 a { color: inherit; text-decoration: none; }
 
 ul, ol { list-style: none; padding: 0; }
@@ -578,8 +580,17 @@ p { color: var(--muted); }
 
 .works-empty {
   text-align: center;
-  padding: 40px 0;
-  color: var(--muted);
+  padding: 56px 24px;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.works-empty-title {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.12rem;
+  color: var(--ink);
+  margin-bottom: 6px;
 }
 
 /* =========================================================

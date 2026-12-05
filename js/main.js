@@ -38,6 +38,11 @@
   const filterButtons = document.querySelectorAll(".filter-btn");
   const workCards = document.querySelectorAll(".work-card");
   const worksEmpty = document.getElementById("worksEmpty");
+  const filterBar = document.getElementById("filterBar");
+
+  // Kalau belum ada karya: sembunyikan filter, tampilkan pesan kosong.
+  if (filterBar && workCards.length === 0) filterBar.hidden = true;
+  if (worksEmpty) worksEmpty.hidden = workCards.length !== 0;
 
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
