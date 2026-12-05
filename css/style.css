@@ -42,6 +42,7 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  overflow-x: hidden;
 }
 
 img, svg { display: block; max-width: 100%; }
@@ -363,12 +364,20 @@ section[id] { scroll-margin-top: 86px; }
 
 .monogram {
   position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: clamp(150px, 45vw, 210px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(150deg, #0e7c66, #16a085);
+  color: #ffffff;
   font-family: var(--font-head);
   font-weight: 800;
-  font-size: 7rem;
-  color: var(--accent);
-  letter-spacing: -0.04em;
-  text-shadow: 0 18px 40px rgba(14, 124, 102, 0.25);
+  font-size: clamp(5rem, 19vw, 6.8rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  box-shadow: 0 26px 50px -22px rgba(14, 124, 102, 0.65);
 }
 
 .visual-tags {
@@ -849,7 +858,7 @@ section[id] { scroll-margin-top: 86px; }
    ========================================================= */
 @media (max-width: 960px) {
   .hero-grid { grid-template-columns: 1fr; }
-  .hero-visual { order: -1; max-width: 420px; margin-inline: auto; }
+  .hero-visual { order: -1; width: 100%; max-width: 380px; margin-inline: auto; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .works-grid { grid-template-columns: repeat(2, 1fr); }
   .featured-grid { grid-template-columns: 1fr; }
@@ -884,6 +893,9 @@ section[id] { scroll-margin-top: 86px; }
   .nav-cta { text-align: center; margin-top: 8px; }
 
   .chip-a, .chip-b, .chip-c { font-size: 0.72rem; padding: 7px 11px; }
+  .chip-a { top: 5%; left: 4%; }
+  .chip-b { top: 44%; right: 4%; }
+  .chip-c { bottom: 6%; left: 6%; }
   .hero-stats { gap: 26px; }
 }
 
